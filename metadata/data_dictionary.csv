@@ -1,0 +1,93 @@
+dataset_id,column_position,column_name,data_type,nullable,missing_count,unit,primary_key_component,definition,provenance,notes
+A1,1,district_name,string,false,0,,true,English district name in the processed source.,source-derived,Pre-standardization header: district.
+A1,2,census_year,integer,false,0,year,true,Census reference year; constant 2024.,project-added census reference year,Pre-standardization header: year.
+A1,3,total_population,integer,false,0,persons,false,Total population for this geographic record.,source-derived,
+A1,4,male,integer,false,0,persons,false,"Male population, all ages combined.",source-derived,
+A1,5,female,integer,false,0,persons,false,"Female population, all ages combined.",source-derived,
+A1,6,age_00_14,integer,false,0,persons,false,"Population aged 0–14 years inclusive, both sexes combined.",source-derived,Pre-standardization header: age_0_14.
+A1,7,age_15_59,integer,false,0,persons,false,"Population aged 15–59 years inclusive, both sexes combined.",source-derived,
+A1,8,age_60_64,integer,false,0,persons,false,"Population aged 60–64 years inclusive, both sexes combined.",source-derived,
+A1,9,age_65_plus,integer,false,0,persons,false,"Population aged 65 years and over, both sexes combined.",source-derived,
+A2,1,district_name,string,false,0,,true,English district name in the processed source.,source-derived,Pre-standardization header: district.
+A2,2,census_year,integer,false,0,year,true,Census reference year; constant 2024.,project-added census reference year,Pre-standardization header: year.
+A2,3,total_population,integer,false,0,persons,false,Total population for this geographic record.,source-derived,
+A2,4,sinhalese,integer,false,0,persons,false,Population in the source category: Sinhalese.,source-derived,
+A2,5,sri_lanka_tamil,integer,false,0,persons,false,Population in the source category: Sri Lanka Tamil.,source-derived,
+A2,6,indian_tamil_malaiyaga_thamilar,integer,false,0,persons,false,Population in the source category: Indian Tamil / Malaiyaga Thamilar.,source-derived,Pre-standardization header: indian_tamil.
+A2,7,sri_lanka_moor_muslim,integer,false,0,persons,false,Population in the source category: Sri Lanka Moor / Muslim.,source-derived,Pre-standardization header: sri_lanka_muslim.
+A2,8,burgher,integer,false,0,persons,false,Population in the source category: Burgher.,source-derived,
+A2,9,malay,integer,false,0,persons,false,Population in the source category: Malay.,source-derived,
+A2,10,sri_lanka_chetty,integer,false,0,persons,false,Population in the source category: Sri Lanka Chetty.,source-derived,
+A2,11,bharatha,integer,false,0,persons,false,Population in the source category: Bharatha.,source-derived,
+A2,12,veddhas,integer,false,0,persons,false,Population in the source category: Veddhas.,source-derived,
+A2,13,other,integer,false,0,persons,false,Population in the source Other ethnic group category.,source-derived,
+A3,1,district_name,string,false,0,,true,English district name in the processed source.,source-derived,Pre-standardization header: district.
+A3,2,census_year,integer,false,0,year,true,Census reference year; constant 2024.,project-added census reference year,Pre-standardization header: year.
+A3,3,total_population,integer,false,0,persons,false,Total population for this geographic record.,source-derived,
+A3,4,buddhist,integer,false,0,persons,false,Population in the source category: Buddhist.,source-derived,
+A3,5,hindu,integer,false,0,persons,false,Population in the source category: Hindu.,source-derived,
+A3,6,islam,integer,false,0,persons,false,Population in the source category: Islam.,source-derived,
+A3,7,roman_catholic,integer,false,0,persons,false,Population in the source category: Roman Catholic.,source-derived,
+A3,8,other_christian,integer,false,0,persons,false,Population in the source category: Other Christian.,source-derived,
+A3,9,other,integer,false,0,persons,false,Population in the source Other religion category.,source-derived,
+A4,1,district_name,string,false,0,,true,English district name in the processed source.,source-derived,Pre-standardization header: district.
+A4,2,census_year,integer,false,0,year,true,Census reference year; constant 2024.,project-added census reference year,Pre-standardization header: year.
+A4,3,total_migrant_population,integer,false,0,persons,false,Total migrant population for this district; not total resident population.,source-derived,
+A4,4,marriage,integer,false,0,persons,false,Migrants whose main reason is: Marriage.,source-derived,
+A4,5,employment_or_job_search,integer,false,0,persons,false,Migrants whose main reason is: Employment / searching for a job.,source-derived,
+A4,6,education,integer,false,0,persons,false,Migrants whose main reason is: Education.,source-derived,
+A4,7,accompanied_family_member,integer,false,0,persons,false,Migrants whose main reason is: Accompanied a family member.,source-derived,
+A4,8,returning_for_permanent_residence,integer,false,0,persons,false,Migrants whose main reason is: Returning for permanent residence.,source-derived,English source heading truncated; meaning follows Sinhala heading.
+A4,9,development_project,integer,false,0,persons,false,Migrants whose main reason is: Development project.,source-derived,
+A4,10,resettled_after_displacement,integer,false,0,persons,false,Migrants whose main reason is: Resettled after displacement.,source-derived,
+A4,11,disaster_or_displacement_in_prior_place,integer,false,0,persons,false,Migrants whose main reason is: Disaster / displacement in the prior place.,source-derived,
+A4,12,other,integer,false,0,persons,false,Migrants in the source Other main reason category.,source-derived,
+A5,1,district_name,string,false,0,,true,English district name in the processed source.,source-derived,Pre-standardization header: district.
+A5,2,ds_name,string,false,0,,true,English DS division name in the processed source. Name variants across datasets are documented; mappings are not certified.,source-derived,Pre-standardization header: ds_division.
+A5,3,census_year,integer,false,0,year,true,Census reference year; constant 2024.,project-added census reference year,Pre-standardization header: year.
+A5,4,total_population,integer,false,0,persons,false,Total population for this geographic record.,source-derived,
+A5,5,male,integer,false,0,persons,false,"Male population, all ages combined.",source-derived,
+A5,6,female,integer,false,0,persons,false,"Female population, all ages combined.",source-derived,
+A5,7,age_00_14,integer,false,0,persons,false,"Population aged 0–14 years inclusive, both sexes combined.",source-derived,Pre-standardization header: age_0_14.
+A5,8,age_15_59,integer,false,0,persons,false,"Population aged 15–59 years inclusive, both sexes combined.",source-derived,
+A5,9,age_60_64,integer,false,0,persons,false,"Population aged 60–64 years inclusive, both sexes combined.",source-derived,
+A5,10,age_65_plus,integer,false,0,persons,false,"Population aged 65 years and over, both sexes combined.",source-derived,65+ per actual column heading; English title contains typo.
+GN1,1,gn_id,string,false,0,,true,"Project-generated hierarchical GN identifier, e.g. LK/11/03/005.",project-generated,
+GN1,2,country_code,string,false,0,,false,Country code LK.,project-generated,Import as text; preserve original code characters and leading zeros.
+GN1,3,census_year,integer,false,0,year,true,Census reference year; constant 2024.,project-added census reference year,
+GN1,4,province_code,string,false,0,,false,One-digit province code from the GN source.,source-derived,Import as text; preserve original code characters and leading zeros.
+GN1,5,province_name,string,false,0,,false,English province name from the GN population source.,source-derived,
+GN1,6,district_code,string,false,0,,false,Two-digit province-and-district code from the GN source.,source-derived,Import as text; preserve original code characters and leading zeros.
+GN1,7,district_name,string,false,0,,false,English district name in the processed source.,source-derived,
+GN1,8,ds_code,string,false,0,,false,Two-digit DS component within a district; preserve leading zeros.,source-derived,Import as text; preserve original code characters and leading zeros.
+GN1,9,ds_name,string,false,0,,false,English DS division name in the processed source. Name variants across datasets are documented; mappings are not certified.,source-derived,
+GN1,10,gn_code,string,false,0,,false,Three-digit GN component within a DS division; preserve leading zeros.,source-derived,Import as text; preserve original code characters and leading zeros.
+GN1,11,gn_name,string,false,0,,false,Cleaned English GN display name; see documented name corrections.,source-derived,
+GN1,12,gn_number,string,true,55,,false,"Administrative GN number as supplied; may contain letters, spaces or slashes; not the same as gn_code.",source-derived,55 missing values retained; do not substitute zero or gn_code.
+GN1,13,ds_id,string,false,0,,false,"Project-generated hierarchical DS identifier, e.g. LK/11/03.",project-generated,
+GN1,14,district_id,string,false,0,,false,"Project-generated hierarchical district identifier, e.g. LK/11.",project-generated,
+GN1,15,province_id,string,false,0,,false,"Project-generated hierarchical province identifier, e.g. LK/1.",project-generated,
+GN1,16,total_population,integer,false,0,persons,false,Total population for this geographic record.,source-derived,Pre-standardization header: population_total.
+GN1,17,male,integer,false,0,persons,false,"Male population, all ages combined.",source-derived,
+GN1,18,female,integer,false,0,persons,false,"Female population, all ages combined.",source-derived,
+GN1,19,five_year_total,integer,false,0,persons,false,Total from the five-year age source; equals sum of twenty age groups in processed data.,source-derived with documented project zero-fill,Five records were zero-filled by the project; see metadata/data_exceptions.csv.
+GN1,20,age_00_04,integer,false,0,persons,false,"Population aged 0–4 years inclusive, both sexes combined.",source-derived with documented project zero-fill,Five records were zero-filled by the project; see metadata/data_exceptions.csv.
+GN1,21,age_05_09,integer,false,0,persons,false,"Population aged 5–9 years inclusive, both sexes combined.",source-derived with documented project zero-fill,Five records were zero-filled by the project; see metadata/data_exceptions.csv.
+GN1,22,age_10_14,integer,false,0,persons,false,"Population aged 10–14 years inclusive, both sexes combined.",source-derived with documented project zero-fill,Five records were zero-filled by the project; see metadata/data_exceptions.csv.
+GN1,23,age_15_19,integer,false,0,persons,false,"Population aged 15–19 years inclusive, both sexes combined.",source-derived with documented project zero-fill,Five records were zero-filled by the project; see metadata/data_exceptions.csv.
+GN1,24,age_20_24,integer,false,0,persons,false,"Population aged 20–24 years inclusive, both sexes combined.",source-derived with documented project zero-fill,Five records were zero-filled by the project; see metadata/data_exceptions.csv.
+GN1,25,age_25_29,integer,false,0,persons,false,"Population aged 25–29 years inclusive, both sexes combined.",source-derived with documented project zero-fill,Five records were zero-filled by the project; see metadata/data_exceptions.csv.
+GN1,26,age_30_34,integer,false,0,persons,false,"Population aged 30–34 years inclusive, both sexes combined.",source-derived with documented project zero-fill,Five records were zero-filled by the project; see metadata/data_exceptions.csv.
+GN1,27,age_35_39,integer,false,0,persons,false,"Population aged 35–39 years inclusive, both sexes combined.",source-derived with documented project zero-fill,Five records were zero-filled by the project; see metadata/data_exceptions.csv.
+GN1,28,age_40_44,integer,false,0,persons,false,"Population aged 40–44 years inclusive, both sexes combined.",source-derived with documented project zero-fill,Five records were zero-filled by the project; see metadata/data_exceptions.csv.
+GN1,29,age_45_49,integer,false,0,persons,false,"Population aged 45–49 years inclusive, both sexes combined.",source-derived with documented project zero-fill,Five records were zero-filled by the project; see metadata/data_exceptions.csv.
+GN1,30,age_50_54,integer,false,0,persons,false,"Population aged 50–54 years inclusive, both sexes combined.",source-derived with documented project zero-fill,Five records were zero-filled by the project; see metadata/data_exceptions.csv.
+GN1,31,age_55_59,integer,false,0,persons,false,"Population aged 55–59 years inclusive, both sexes combined.",source-derived with documented project zero-fill,Five records were zero-filled by the project; see metadata/data_exceptions.csv.
+GN1,32,age_60_64,integer,false,0,persons,false,"Population aged 60–64 years inclusive, both sexes combined.",source-derived with documented project zero-fill,Five records were zero-filled by the project; see metadata/data_exceptions.csv.
+GN1,33,age_65_69,integer,false,0,persons,false,"Population aged 65–69 years inclusive, both sexes combined.",source-derived with documented project zero-fill,Five records were zero-filled by the project; see metadata/data_exceptions.csv.
+GN1,34,age_70_74,integer,false,0,persons,false,"Population aged 70–74 years inclusive, both sexes combined.",source-derived with documented project zero-fill,Five records were zero-filled by the project; see metadata/data_exceptions.csv.
+GN1,35,age_75_79,integer,false,0,persons,false,"Population aged 75–79 years inclusive, both sexes combined.",source-derived with documented project zero-fill,Five records were zero-filled by the project; see metadata/data_exceptions.csv.
+GN1,36,age_80_84,integer,false,0,persons,false,"Population aged 80–84 years inclusive, both sexes combined.",source-derived with documented project zero-fill,Five records were zero-filled by the project; see metadata/data_exceptions.csv.
+GN1,37,age_85_89,integer,false,0,persons,false,"Population aged 85–89 years inclusive, both sexes combined.",source-derived with documented project zero-fill,Five records were zero-filled by the project; see metadata/data_exceptions.csv.
+GN1,38,age_90_94,integer,false,0,persons,false,"Population aged 90–94 years inclusive, both sexes combined.",source-derived with documented project zero-fill,Five records were zero-filled by the project; see metadata/data_exceptions.csv.
+GN1,39,age_95_plus,integer,false,0,persons,false,"Population aged 95 years and over, both sexes combined.",source-derived with documented project zero-fill,Five records were zero-filled by the project; see metadata/data_exceptions.csv.
