@@ -79,7 +79,7 @@ docs/         # Methodology, naming conventions and quality notes
 - [Source inventory](metadata/sources.csv): source titles, release qualifications, checksums and reuse status.
 - [Data dictionary](metadata/data_dictionary.csv): field definitions, data types, missingness and provenance.
 - [Methodology](docs/methodology.md) and [naming conventions](docs/naming_conventions.md).
-- [Changelog](CHANGELOG.md) and [citation metadata](CITATION.cff).
+- [Changelog](CHANGELOG.md).
 
 ## Source, attribution and reuse
 
