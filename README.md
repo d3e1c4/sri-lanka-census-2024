@@ -1,7 +1,5 @@
 # Sri Lanka Census 2024
 
-[![Data Validation](https://github.com/d3e1c4/sri-lanka-census-2024/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/d3e1c4/sri-lanka-census-2024/actions/workflows/validate.yml)
-
 Structured, analysis-ready datasets derived from Sri Lanka's **Census of Population and Housing 2024 (CPH 2024)**, published by the Department of Census and Statistics (DCS), Sri Lanka.
 
 This independent project makes published aggregate census statistics easier to explore, analyze and visualize by providing consistent CSV and Excel files, machine-readable metadata, source references and automated data validation. It is intended for researchers, students, data analysts and developers.
